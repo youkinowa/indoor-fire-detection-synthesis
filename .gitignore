@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data & outputs
+Indoor Laboratory Fire Dataset/
+data/
+outputs/
+src/**/__pycache__/
+*.csv
+*.png
+*.pth
+
+# OS
+.DS_Store
+Thumbs.db
+
+
